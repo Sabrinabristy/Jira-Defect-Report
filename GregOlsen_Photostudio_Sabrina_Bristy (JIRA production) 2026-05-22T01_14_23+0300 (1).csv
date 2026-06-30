@@ -1,0 +1,976 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Due Date,Votes,Labels,Description,Environment,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Attachment,Attachment,Custom field ((backup) Browser/s),Custom field ((backup) Exists in the current implementation?),Custom field ((backup) External issue ID - old),Custom field ((backup) Integrator),Custom field ((backup) Issue Occurred On),Custom field ((backup) Issue Status Comment),Custom field ((backup) Platform),Custom field ((backup) Root of the problem),Custom field ((backup) Test Type),Custom field ((backup) Test case priority),Custom field ((backup) Type of Issue),Custom field ((backup) Work Type),"Custom field ((backup, del) Test tasks)","Custom field ((tmp, del) Build/s)","Custom field ((tmp, del?) TestCase Link)",Custom field (Account),Custom field (Actual Result),Custom field (Affected Test Cases),Custom field (Affects Build/s),Custom field (Asana link),Custom field (BT Jira ID),Custom field (BT Project),Custom field (Basecamp Link),Custom field (Billable Category),Custom field (Browser),Custom field (Browser / Environment),Custom field (Browser Version),Custom field (Build/s),Custom field (Business Unit),Custom field (CQ ID),Custom field (CS Project Coordinator),Custom field (Case Study necessity postpone date),Custom field (Client Device),Custom field (Client Device Version),Custom field (Cloud Version),Custom field (Core issue),Custom field (Created By),Custom field (Development),Custom field (End Date),Custom field (Epic Link),Custom field (Epic/Theme),Custom field (Error Type),Custom field (Expected Result),Custom field (Flagged),Custom field (Found by),Custom field (Functionality Changes?),Custom field (Handled By (SGW Tester)),Custom field (Hardware Version),Custom field (Impact),Custom field (Impacted Areas),Custom field (Importance),Custom field (Iteration),Custom field (Level),Custom field (New Original Estimate),Custom field (Next Step),Custom field (Number of candidates),Custom field (Occurrence),Custom field (Original story points),Custom field (Parent Link),Custom field (Partner Contact),Custom field (Payment Status),Custom field (Planned Efforts (FTE)),Custom field (Priority Level),Custom field (Proxy Required),Custom field (RFX Coordinator),Custom field (Rank),Custom field (Rank (Obsolete)),Custom field (Regional Coordinator),Custom field (Related Cases),Custom field (Reported Version),Custom field (Request Info From),Custom field (Revised),Custom field (Router),Custom field (SF Case No),Custom field (SGW Jira ID),Custom field (Severity/Importance),Custom field (Share with),Custom field (Solution),Sprint,Custom field (Start Date),Custom field (Supervisor),Custom field (TVS ID),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team),Custom field (Team Role),Custom field (Test Type),Custom field (TestLink case),Custom field (Time Category),Custom field (To Attention Of),Custom field (Type of engagement),Custom field (URL),Custom field (Users),Custom field (Version To Fix),Custom field (WSJF),Custom field (Wiki Link),Custom field (Wires Link),Custom field (ZendeskID),Custom field (Обеспечение оборудованием),Comment,Comment
+Sessions: Standard Session: “Additional Subjects” dropdown contains None and 7 values only,QATC-993704,3999221,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 11:52 PM,19/May/26 9:37 AM,22/May/26 1:14 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions tab
+ # Click “Book now” on Standard Session
+ # Open “Additional Subjects” dropdown
+
+*Actual result:* “Additional Subjects” dropdown contains None and 7 values only. Please see [^bug 51_GO.mp4]
+
+*Expected result:* Dropdown should contain 10 values plus “None” as per requirement.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 11:51 PM;s.bristy;bug 51_GO.mp4;https://jira.a1qa.com/secure/attachment/2787226/bug+51_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvp48:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Contact form mandatory fields are not visually marked as required,QATC-993699,3999216,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 11:36 PM,18/May/26 11:36 PM,22/May/26 12:15 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Connect tab
+ # Select Contact page
+ # Scroll down to form
+ # Observe form field labels
+ # Check required fields
+
+*Actual result:* Contact form mandatory fields are not visually marked as required. Please see [^bug 50_GO.png]
+
+*Expected result:* All mandatory fields should be visually marked as required. ","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 11:35 PM;s.bristy;bug 50_GO.png;https://jira.a1qa.com/secure/attachment/2787220/bug+50_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvp34:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Work>Portrait Gallery: 24 number image in the portrait gallery on page 2 is displayed in a smaller size compared to other images in the same grid,QATC-993698,3999213,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 11:19 PM,18/May/26 11:19 PM,21/May/26 1:25 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to https://photostudio.demohoster.com/
+ # Click Work tab
+ # Select Portrait page
+ # Navigate to Page 2
+ # Click the last photo(24 number)
+ # Observe the opened image size
+ # Compare with other images in the same page (e.g., image 20 and others)
+
+*Actual result:* 24 number image in the portrait gallery on page 2 is displayed in a smaller size compared to other images in the same grid. Please see [^bug 49_GO.mp4]
+
+*Expected result:* All images in the portrait gallery modal should open in a consistent size with proper scaling and clarity.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 11:19 PM;s.bristy;bug 49_GO.mp4;https://jira.a1qa.com/secure/attachment/2787218/bug+49_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvp2g:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Work>Gallery: Footer alignment breaks and empty space appears in mobile view,QATC-993656,3999157,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 9:42 PM,18/May/26 9:42 PM,21/May/26 1:25 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:* 
+ # Open https://photostudio.demohoster.com/
+ # Enable mobile view in browser DevTools
+ # Click Work tab
+ # Select any page from dropdown menu (Portrait )
+ # Observe footer alignment and page spacing
+
+*Actual result:* Footer alignment breaks and empty space appears in mobile view. Please see [^bug 48_GO.mp4]
+
+*Expected result:* Footer should remain properly aligned at the bottom of the page without unnecessary empty spacing in mobile view.
+
+*Note:* Issue is reproducible on the Connect>Philanthropy page.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 9:41 PM;s.bristy;bug 48_GO.mp4;https://jira.a1qa.com/secure/attachment/2787169/bug+48_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvoq0:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Work: Portrait gallery multiple-photo preview does not load properly after opening image in mobile view,QATC-993636,3999121,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 8:16 PM,18/May/26 8:16 PM,21/May/26 1:25 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/] 
+ # Enable mobile responsive mode (iPhone XR)
+ # Click Work tab
+ # Select Portrait page
+ # Click any preview image
+ # Observe opened gallery view
+
+*Actual result:* Portrait gallery multiple-photo preview does not load properly after opening image in mobile view. Please see [^bug 47_GO.mp4]
+
+*Expected result:* Gallery should display multiple preview photos from current page immediately after opening an image.
+
+*Note:* Issue is reproducible across all gallery pages for all Gallery section under Work.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 8:16 PM;s.bristy;bug 47_GO.mp4;https://jira.a1qa.com/secure/attachment/2787141/bug+47_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvoi0:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Sessions: Book Session page layout breaks and content overflows outside container causing horizontal scrolling and layout misalignment,QATC-993633,3999116,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 7:57 PM,18/May/26 7:57 PM,21/May/26 1:25 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions tab
+ # Click “Book now” on any session
+ # Observe Book Session page layout
+
+*Actual result:* Book Session page layout breaks and content overflows outside container causing horizontal scrolling and layout misalignment. Please see [^bug 46_GO.mp4]
+
+*Expected result:* Layout should remain responsive and fully visible within screen width.
+
+*Note:* Issue is reproducible on Book Information page for all Sessions.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 7:37 PM;s.bristy;bug 46_GO.mp4;https://jira.a1qa.com/secure/attachment/2787136/bug+46_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvogw:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Contact page displays a broken layout and content overflows outside container in mobile view ,QATC-993614,3999084,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 6:41 PM,18/May/26 6:41 PM,21/May/26 1:25 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Enable mobile responsive mode (iPhone XR)
+ # Click Connect tab
+ # Select Contact page
+ # Observe content alignment and layout.
+
+*Actual result:* Contact page displays a broken layout and content overflows outside container in mobile view. Please see [^bug 45_GO.mp4]
+
+*Expected result:* Contact page should display a responsive layout with proper alignment.
+
+*Note:* Issue is reproducible across different screen sizes and affects usability of Contact page content visibility.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 6:40 PM;s.bristy;bug 45_GO.mp4;https://jira.a1qa.com/secure/attachment/2787107/bug+45_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvo9s:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Contact page footer section is missing,QATC-993415,3998620,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 12:24 AM,18/May/26 12:24 AM,21/May/26 1:25 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Contact
+ # Scroll to bottom of page
+ # Compare with other website pages
+
+*Actual result:* Contact page footer section is missing. Please see [^bug 44_GO.mp4]
+
+*Expected result:* Contact page should display footer section consistently with other website pages.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 12:24 AM;s.bristy;bug 44_GO.mp4;https://jira.a1qa.com/secure/attachment/2786730/bug+44_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvlgw:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Footer: Contact number displays  as “+44 0207 435 2068”instead of ""+44 0207 435 2086” across website pages",QATC-993414,3998619,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,18/May/26 12:18 AM,18/May/26 12:18 AM,21/May/26 1:25 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Open pages containing footer section
+ # Observe displayed footer Contact number
+ # Compare with requirement document
+
+*Actual result:* Contact number displays  as “+44 0207 435 2068”instead of ""+44 0207 435 2086” across website pages. Please see [^bug 43_GO.mp4]
+
+*Expected result:* Footer should display Contact  number “+44 0207 435 2086” according to requirement.
+
+*Note:* Issue is reproducible across multiple pages containing footer section.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"18/May/26 12:18 AM;s.bristy;bug 43_GO.mp4;https://jira.a1qa.com/secure/attachment/2786729/bug+43_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvlgo:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Sessions: Our Sessions page displays alternative layout structure instead of mentioned in requirement ,QATC-993408,3998613,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,17/May/26 11:46 PM,20/May/26 4:40 PM,21/May/26 1:25 AM,20/May/26 4:40 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions tab
+ # Go to any session 
+ # Observe session image and information layout
+
+*Actual result:* Our Sessions page displays alternative layout structure instead of mentioned in requirement . Please see [^bug 42_GO.png]
+
+*Expected result:* Session information should appear below the image according to requirement layout structure.
+
+*Note:* Issue reproducible in Book Session page for all Sessions.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"17/May/26 11:46 PM;s.bristy;bug 42_GO.png;https://jira.a1qa.com/secure/attachment/2786724/bug+42_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvlfc:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Header>Book Session Page: Search input field appears vertically misaligned and thinner compared to normal header layout styling.,QATC-993406,3998611,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,17/May/26 11:20 PM,17/May/26 11:20 PM,21/May/26 1:45 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:* 
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions tab
+ # Click Book now button from any session
+ # Go to Book Session page
+ # Observe search bar layout in header section
+
+*Actual result:* Search input field appears vertically misaligned and thinner compared to normal header layout styling. Please see [^bug 41_GO.png]
+
+*Expected result:* Search input field should maintain consistent height, alignment, and styling across all pages.
+
+*Note:* Issue is reproducible on Connect> Contact page Header.
+ ","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"17/May/26 11:15 PM;s.bristy;bug 41_GO.png;https://jira.a1qa.com/secure/attachment/2786722/bug+41_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvlew:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Contact page displays alternative layout structure instead of required formatting for the message section,QATC-993405,3998610,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,17/May/26 10:58 PM,20/May/26 4:40 PM,21/May/26 1:08 AM,20/May/26 4:40 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Select Contact page
+ # Observe image and Message text layout
+
+*Actual result:* Contact page displays alternative layout structure instead of required formatting for the message section. Please see [^bug 40_GO.png]
+
+*Expected result:* The section layout must align with specifications where the photo is centered on top and the message text follows directly underneath.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"17/May/26 10:57 PM;s.bristy;bug 40_GO.png;https://jira.a1qa.com/secure/attachment/2786719/bug+40_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvleo:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Philanthropy page displays alternative layout structure instead of required formatting for the article section,QATC-993402,3998607,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,17/May/26 10:01 PM,20/May/26 4:43 PM,21/May/26 1:15 AM,20/May/26 4:43 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Select Philanthropy page
+ # Observe image and article placement
+
+*Actual result:* Philanthropy page displays alternative layout structure instead of required formatting for the article section. Please see [^bug 39_GO.png, bug 39.1_GO.png]
+
+*Expected result:* The section layout must align with requirement where the image is positioned on top and the text block follows specific format.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"17/May/26 9:59 PM;s.bristy;bug 39_GO.png;https://jira.a1qa.com/secure/attachment/2786715/bug+39_GO.png","17/May/26 10:00 PM;s.bristy;bug 39.1_GO.png;https://jira.a1qa.com/secure/attachment/2786714/bug+39.1_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvle0:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Sessions: Mini Studio Session displays  additional “From” text before session price,QATC-993398,3998603,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,17/May/26 9:32 PM,20/May/26 4:41 PM,20/May/26 10:38 PM,20/May/26 4:41 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions page
+ # Observe session price section for Mini Studio session 
+
+*Actual result:* Mini Studio Session displays  additional “From” text before session price. Please see [^bug 38_GO.png]
+
+*Expected result:* Session price should match requirement format exactly:“$250 USD”.
+
+*Note:* Issue is reproducible for Mini Outdoor Session and Standard Session cards.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"17/May/26 9:31 PM;s.bristy;bug 38_GO.png;https://jira.a1qa.com/secure/attachment/2786710/bug+38_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvld4:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Clients: Lauren Lucia client image does not redirect to required external Facebook page,QATC-993389,3998589,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,17/May/26 8:10 PM,20/May/26 4:42 PM,21/May/26 1:12 AM,20/May/26 4:42 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Clients page
+ # Locate “Lauren Lucia” client entry
+ # Click the client image
+
+*Actual result:* Lauren Lucia client image does not redirect to required external Facebook page. Please see [^bug 37_GO.mp4]
+
+*Expected result:* Lauren Lucia client image should redirect user to the required Facebook page: {{https://www.facebook.com/LaurenLuciaDesigns}}","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"17/May/26 8:10 PM;s.bristy;bug 37_GO.mp4;https://jira.a1qa.com/secure/attachment/2786698/bug+37_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvla0:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Work: Lifestyle Gallery photo 55 fails to load on page 5 and displays broken image placeholder,QATC-993387,3998587,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,17/May/26 8:04 PM,17/May/26 8:04 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work tab
+ # Click Lifestyle
+ # Navigate to page 5
+ # Observe photo position 55
+ # Click the empty photo placeholder
+
+*Actual result:* Lifestyle Gallery photo 55 fails to load on page 5 and displays broken image placeholder. Please see [^bug 36_GO.mp4]
+
+*Expected result:* Photo 55 should display correctly and open successfully in preview mode without image loading error.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"17/May/26 8:02 PM;s.bristy;bug 36_GO.mp4;https://jira.a1qa.com/secure/attachment/2786696/bug+36_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvl9k:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Philanthropy: Required testimonial paragraphs beginning with “Alexandra Frida” and “Cluse Watches” are missing from the article content.,QATC-993310,3998502,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 11:34 PM,16/May/26 11:34 PM,21/May/26 1:14 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:* 
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Philanthropy page
+ # Scroll to the end of the article content
+ # Compare displayed article with requirement document
+
+*Actual result:* Required testimonial paragraphs beginning with “Alexandra Frida” and “Cluse Watches” are missing from the article content. Please see [^bug 35_GO.mp4]
+
+*Expected result:* Philanthropy article should display the complete required content including Alexandra Frida and Cluse Watches testimonial paragraphs.
+ ","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 11:34 PM;s.bristy;bug 35_GO.mp4;https://jira.a1qa.com/secure/attachment/2786580/bug+35_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkqo:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Contact: Sessions tab is missing from the main navigation bar when navigates to Contact page under Connect tab,QATC-993309,3998501,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 11:16 PM,16/May/26 11:16 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect menu
+ # Click Contact page
+ # Observe the main navigation bar in header
+
+*Actual result:* Sessions tab is missing from the main navigation bar when navigates to Contact page under Connect tab. Please see [^bug 34_GO.mp4]
+
+*Expected result:* Main navigation bar should consistently display all required tabs including Sessions on Contact page.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 11:15 PM;s.bristy;bug 34_GO.mp4;https://jira.a1qa.com/secure/attachment/2786579/bug+34_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkqg:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Philanthropy:  Article content contains spelling mismatches compared to requirement text during page display,QATC-993308,3998500,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,16/May/26 11:09 PM,20/May/26 4:43 PM,21/May/26 1:16 AM,20/May/26 4:43 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Philanthropy page
+ # Compare displayed article with requirement document
+
+*Actual result:* Article content contains spelling mismatches compared to requirement text during page display. Please see [^bug 33_GO.png]
+
+*Expected result:* Article content should match requirement text exactly.
+
+*Note:* “intirest” instead of “interest” and “famely” instead of “family”.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 11:08 PM;s.bristy;bug 33_GO.png;https://jira.a1qa.com/secure/attachment/2786578/bug+33_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkq8:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Philanthropy: Article content displays broken “../images” text references inside paragraphs.,QATC-993307,3998499,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,16/May/26 11:00 PM,20/May/26 4:43 PM,21/May/26 1:16 AM,20/May/26 4:43 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Philanthropy page
+ # Observe article content
+
+*Actual result:* Article content displays broken “../images” text references inside paragraphs. Please see [^bug 32_GO.png]
+
+{*}Expected result{*}: Article content should display clean formatted text without broken image path references.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 10:59 PM;s.bristy;bug 32_GO.png;https://jira.a1qa.com/secure/attachment/2786577/bug+32_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkq0:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Contact: Website loads for extended time and returns 504 Gateway Timeout after click Send Message button,QATC-993306,3998498,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 10:50 PM,16/May/26 10:50 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Contact page
+ # Enter valid data in all mandatory fields
+ # Click Send Message
+ # Observe response behavior
+
+*Actual result:*  Website loads for extended time and returns 504 Gateway Timeout after click Send Message button. Please see [^bug 31_GO.mp4]
+
+*Expected result:* Message should be submitted successfully without server timeout.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 10:50 PM;s.bristy;bug 31_GO.mp4;https://jira.a1qa.com/secure/attachment/2786576/bug+31_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkps:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Contact: Email field accepts invalid email format without displaying validation error message.,QATC-993305,3998497,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 10:39 PM,16/May/26 10:39 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Contact page
+ # Enter invalid email format in Email field 
+ # Fill all remaining mandatory fields with valid data
+ # Click “Send Message”
+ # Observe Email field validation behavior
+
+*Actual result:* Email field accepts invalid email format without displaying validation error message. Please see [^bug 30_GO.mp4]
+
+*Expected result:* Email field should display validation error message for invalid email format.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 10:36 PM;s.bristy;bug 30_GO.mp4;https://jira.a1qa.com/secure/attachment/2786575/bug+30_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkpk:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Contact: Firstname field accepts numeric and special characters without validation,QATC-993302,3998493,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 10:04 PM,16/May/26 10:04 PM,21/May/26 1:09 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Contact page
+ # Enter numeric and special character values in Firstname input field
+ # Fill remaining mandatory fields with valid data
+ # Click Send Message
+ # Observe validation behavior
+
+*Actual result:* Firstname field accepts numeric and special characters without validation. Please see [^bug 29_GO.mp4]
+
+*Expected result:* Firstname input field should reject numeric and special character input.
+
+*Note:* Issue is reproducible for Lastname, Subject and Message fields.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 9:49 PM;s.bristy;bug 29_GO.mp4;https://jira.a1qa.com/secure/attachment/2786572/bug+29_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkoo:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Contact page: Lastname field stops accepting input after 8 characters ,QATC-993301,3998492,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 9:28 PM,16/May/26 9:28 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Contact page
+ # Enter more than 8 alphabetic characters in Lastname field
+ # Observe field behavior
+
+*Actual result:* Lastname field stops accepting input after 8 characters. Please see [^bug 28_GO.mp4]
+
+*Expected result:* Lastname field should accept up to 48 characters according to requirement.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 9:28 PM;s.bristy;bug 28_GO.mp4;https://jira.a1qa.com/secure/attachment/2786571/bug+28_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkog:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Contact page Firstname field does not display required validation message ,QATC-993300,3998491,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 9:13 PM,16/May/26 9:13 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:* 
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Contact page
+ # Leave Firstname field empty
+ # Fill remaining mandatory fields with valid data
+ # Click Send Message
+ # Observe validation behavior
+
+*Actual result:* Contact page Firstname field does not display required validation message. Please see [^bug 27_GO.mp4]
+
+*Expected result:* Validation message should display for empty Firstname field as required.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 9:12 PM;s.bristy;bug 27_GO.mp4;https://jira.a1qa.com/secure/attachment/2786570/bug+27_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvko8:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Clients: Laser Performance and MAM entries are missing from Clients Gallery.,QATC-993296,3998486,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 8:06 PM,16/May/26 8:06 PM,20/May/26 10:39 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Clients page
+ # Compare client list with requirement document
+
+*Actual result:* Laser Performance and MAM entries are missing from Clients Gallery. Please see [^bug 26_GO.mp4]
+
+*Expected result:* All required client entries should be displayed in Clients Gallery.
+
+*Note:* Total images should be 30 as requirement. For missing entries there are 28 images.","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 8:04 PM;s.bristy;bug 26_GO.mp4;https://jira.a1qa.com/secure/attachment/2786566/bug+26_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkn4:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect>Clients: Multiple client entries appear in positions different from requirement order.,QATC-993294,3998484,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 7:49 PM,16/May/26 7:49 PM,20/May/26 10:39 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Clients 
+ # Compare displayed client order with requirement document
+
+*Actual result:* Multiple client entries appear in positions different from requirement order. Please see [^bug 25_GO.mp4]
+
+*Expected result:* Clients should appear in the same order as requirement document.
+
+*Note:* Issue affects multiple client entries. Below is the mapping of expected vs actual positions:
+ * Max & Tara Axler — Expected: 3rd | Actual: 12th
+ * Ashley & Rich Baccari — Expected: 4th | Actual: 3rd
+ * Alex Ching — Expected: 10th | Actual: 26th
+ * Kate Cleaves — Expected: 11th | Actual: 9th
+ * Caleb Colpitts — Expected: 12th | Actual: 10th
+ * Jennaca Davies — Expected: 13th | Actual: 11th
+ * Emcor — Expected: 14th | Actual: 19th
+ * Yasmine Ghaemi — Expected: 15th | Actual: 16th
+ * Emily Habansky — Expected: 16th | Actual: 14th
+ * Yaungeun Han — Expected: 17th | Actual: 15th
+ * Jennifer Harris — Expected: 18th | Actual: 13th
+ * Kong Crossfit — Expected: 19th | Actual: 17th
+ * Nikki Thiess-Kusiak — Expected: 20th | Actual: 18th
+ * Leblon — Expected: 22nd | Actual: 20th
+ * Patricia Leunis — Expected: 23rd | Actual: 21st
+ * Lilo Studio — Expected: 24th | Actual: 22nd
+ * Lauren Lucia — Expected: 25th | Actual: 23rd
+ * Lucienne Von Doz — Expected: 26th | Actual: 24th
+ * Ema Ishii — Expected: 27th | Actual: 25th
+ * Maclaren — Expected: 28th | Actual: 27th
+ * Marta Mattsson — Expected: 30th | Actual: 28th
+
+h3.  ","OS: Windows 11 Pro
+
+Browser: Chrome(148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 7:48 PM;s.bristy;bug 25_GO.mp4;https://jira.a1qa.com/secure/attachment/2786564/bug+25_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkmo:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Clients Gallery contains visible spacing between client images during page display,QATC-993289,3998476,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 6:30 PM,16/May/26 6:30 PM,20/May/26 10:39 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Clients page
+ # Observe image gallery layout
+
+*Actual result:* Clients Gallery contains visible spacing between client images during page display. Please see [^bug 24_GO.mp4]
+
+*Expected result:* Client images should appear without visible spacing according to requirement design.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 6:30 PM;s.bristy;bug 24_GO.mp4;https://jira.a1qa.com/secure/attachment/2786558/bug+24_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkkw:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Clients page title displays “Clients” instead of “Clients Gallery”,QATC-993287,3998474,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 6:20 PM,16/May/26 6:20 PM,21/May/26 12:56 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect menu
+ # Click Clients page
+ # Observe page title
+
+*Actual result:* Clients page title displays “Clients” instead of “Clients Gallery”. Please see [^bug 23_GO.png]
+
+*Expected result:* Page title should display “Clients Gallery” according to requirement.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 6:19 PM;s.bristy;bug 23_GO.png;https://jira.a1qa.com/secure/attachment/2786555/bug+23_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkkg:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Connect: Required biography content is missing from Bio & Press page.,QATC-993283,3998470,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 6:14 PM,16/May/26 10:19 PM,21/May/26 12:55 AM,,,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Bio & Press page
+ # Observe biography section
+
+*Actual result:* Required biography content is missing from Bio & Press page. Please see [^bug 22_GO.mp4]
+
+*Expected result:* Bio & Press page should display Gregory Olsen biography and press content according to requirement.
+
+ ","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 6:14 PM;s.bristy;bug 22_GO.mp4;https://jira.a1qa.com/secure/attachment/2786551/bug+22_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvkjk:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"16/May/26 10:19 PM;s.bristy;h2. Connect: Required biography content is missing from Bio & Press page.
+h3. Details
+ * 
+*Type:*!https://jira.a1qa.com/secure/viewavatar?size=xsmall&avatarId=25963&avatarType=issuetype|width=16,height=16!  Bug
+ * 
+*Affects Version/s:1.0*
+ * 
+{*}Component/s:{*}[GregOlsen.PhotoStudio|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+GregOlsen.PhotoStudio]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)
+
+ * 
+*Severity/Importance:*
+2-Major
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Connect tab
+ # Click Bio & Press page
+ # Observe biography section
+
+*Actual result:* Required biography content is missing from Bio & Press page. Please see [^bug 22_GO.mp4]
+
+*Expected result:* Bio & Press page should display Gregory Olsen biography and press content according to requirement.;;;",
+Book Information: “Save this information for next time” checkbox of Contact Information Form is disabled by default,QATC-993150,3998242,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 2:11 AM,16/May/26 2:11 AM,21/May/26 1:05 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions tab
+ # Open any session (Mini Studio Session, Mini Outdoor Session, Standard Session) from Our Sessions
+ # Continue to Book Information page
+ # Scroll to Contact Information
+ # Fill up all the Fields with valid data
+ # Observe “Save this information for next time” checkbox
+
+*Actual result:* “Save this information for next time” checkbox of Contact Information Form is disabled by default. Please see [^bug 21_GO.mp4]
+
+*Expected result:* “Save this information for next time” checkbox should remain enabled and Unchecked by default.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 2:10 AM;s.bristy;bug 21_GO.mp4;https://jira.a1qa.com/secure/attachment/2786381/bug+21_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvj4w:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Book Information: Continue to payment method button of Contact Information Form redirects to a 404 - Page not found page,QATC-993149,3998241,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 1:58 AM,16/May/26 1:58 AM,21/May/26 1:05 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions Tab
+ # Open any session (Mini Studio Session, Mini Outdoor Session, Standard Session)from Our Sessions
+ # Continue Book Information
+ # Scroll to Contact Information
+ # Fill up all the Fields with valid input
+ # Click Continue to payment method.
+
+*Actual Result:* Continue to payment method button of Contact Information Form redirects to a 404 - Page not found page. Please see [^bug 20_GO.mp4]
+
+*Expected result:* Continue to payment method button should lead to the Payment page.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 1:58 AM;s.bristy;bug 20_GO.mp4;https://jira.a1qa.com/secure/attachment/2786380/bug+20_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvj4o:",9223372036854775807,,,,,,,,,1-Critical,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Book Information: Optional field Company is treated as mandatory in Contact Information Form,QATC-993148,3998239,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 1:18 AM,16/May/26 1:18 AM,21/May/26 1:05 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open Mini Studio session from Our Sessions
+ # Continue to Book Information page
+ # Scroll to Contact Information
+ # Leave Company field empty
+ # Fill all other mandatory fields
+ # Click Continue to payment method
+
+*Actual result:* Optional field Company is treated as mandatory in Contact Information Form. Please see [^bug 19_GO.mp4]
+
+*Expected result:* Company field should remain optional and allow empty submission.
+
+*Note:* Issue is reproducible for other two sessions(Mini Outdoor Session, Standard Session)","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 1:18 AM;s.bristy;bug 19_GO.mp4;https://jira.a1qa.com/secure/attachment/2786379/bug+19_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvj48:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Book Information: Email field of Contact form does not display validation error message ""Valid email is required"" for invalid email format",QATC-993147,3998238,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,16/May/26 1:08 AM,20/May/26 4:46 PM,20/May/26 10:37 PM,20/May/26 4:46 PM,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open Mini Studio session from Our Sessions
+ # Continue to Book Information page
+ # Enter invalid email format in Email field
+ # Fill all other mandatory fields with valid data
+ # Click “Continue to payment method”
+ # Observe Email field validation message
+
+*Actual result:*  Email field of Contact form does not display validation error message ""Valid email is required"" for invalid email format. Please see [^bug 18_GO.mp4]{*}{*}
+
+*Expected result:* Error message “Valid email is required.” should display for invalid Email format as mentioned in requirement.
+
+*Note:* Issue is reproducible for other two sessions(Mini Outdoor Session, Standard Session)","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 1:06 AM;s.bristy;bug 18_GO.mp4;https://jira.a1qa.com/secure/attachment/2786378/bug+18_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvj40:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,"16/May/26 5:27 PM;s.bristy;h2. Book Information: Email field of Contact form does not display validation error message ""Valid email is required"" for invalid email format
+h3. Details
+ * 
+*Type:*!https://jira.a1qa.com/secure/viewavatar?size=xsmall&avatarId=25963&avatarType=issuetype|width=16,height=16!  Bug
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[GregOlsen.PhotoStudio|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+GregOlsen.PhotoStudio]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)
+
+ * 
+*Severity/Importance:*
+3-Average
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open Mini Studio session from Our Sessions
+ # Continue to Book Information page
+ # Enter invalid email format in Email field
+ # Fill all other mandatory fields with valid data
+ # Click “Continue to payment method”
+ # Observe Email field validation message
+
+*Actual result:*  Email field of Contact form does not display validation error message ""Valid email is required"" for invalid email format. Please see [^bug 18_GO.mp4]{*}{{*}}
+
+*Expected result:* Error message “Valid email is required” should display for invalid Email format as mentioned in requirement.
+
+*Note:*
+ * Issue is reproducible for other two sessions(Mini Outdoor Session, Standard Session) Under Sessions tab.
+ * Same validation issue is reproducible in Connect tab → Contact Email field.;;;","16/May/26 10:08 PM;s.bristy;h2. Book Information: Email field of Contact form does not display validation error message ""Valid email is required"" for invalid email format
+h3. Details
+ * 
+*Type:*!https://jira.a1qa.com/secure/viewavatar?size=xsmall&avatarId=25963&avatarType=issuetype|width=16,height=16!  Bug
+ * 
+{*}Fix Version/s:{*}None
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[GregOlsen.PhotoStudio|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+GregOlsen.PhotoStudio]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)
+
+ * 
+*Severity/Importance:*
+3-Average
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open Mini Studio session from Our Sessions
+ # Continue to Book Information page
+ # Enter invalid email format in Email field
+ # Fill all other mandatory fields with valid data
+ # Click “Continue to payment method”
+ # Observe Email field validation message
+
+*Actual result:*  Email field of Contact form does not display validation error message ""Valid email is required"" for invalid email format. Please see [^bug 18_GO.mp4]{*}{{*}}
+
+*Expected result:* Error message “Valid email is required.” should display for invalid Email format as mentioned in requirement.
+
+*Note:* Issue is reproducible for other two sessions(Mini Outdoor Session, Standard Session);;;"
+Book Information: Phone field of Contact form accepts alphabetic and special characters.,QATC-993146,3998235,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 12:52 AM,16/May/26 12:52 AM,20/May/26 10:37 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open Mini Studio Session session 
+ # Continue to Book Information page
+ # Scroll to Contact Information
+ # Enter alphabetic or special characters in Phone field
+ # Click Continue to payment method
+
+*Actual result:* Phone field of Contact form accepts alphabetic and special characters. Please see [^bug 17_GO.mp4]
+
+*Expected result:* Phone field should accept numeric characters only.
+
+*Note:* Issue is reproducible for other two session(Mini Outdoor Session, Standard Session).","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 12:52 AM;s.bristy;bug 17_GO.mp4;https://jira.a1qa.com/secure/attachment/2786377/bug+17_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvj3c:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Book Information: Alphabetic input fields of Contact Form accept numeric and special characters,QATC-993145,3998232,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,16/May/26 12:42 AM,16/May/26 10:10 PM,21/May/26 1:02 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open any session(Mini Studio Session, Mini Outdoor Session, Standard Session) from Our sessions
+ # Continue to Book Information page
+ # Scroll to Contact Information
+ # Enter numeric or special characters in alphabetic fields
+ # Click Continue to payment method
+
+*Actual result:* Alphabetic input fields of Contact Form accept numeric and special characters. Please see [^bug 16_GO.mp4]
+
+*Expected result:* Alphabetic input fields should accept alphabetic characters only
+
+*Note:* Issue is reproducible for all the Sessions in the following fields:
+ * Firstname
+ * Lastname
+ * Company
+ * Address
+ * Apartment
+ * City
+ * Country
+ * Postal Code","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"16/May/26 12:41 AM;s.bristy;bug 16_GO.mp4;https://jira.a1qa.com/secure/attachment/2786376/bug+16_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvj2o:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,"16/May/26 5:39 PM;s.bristy;h2. Book Information: Alphabetic input fields of Contact Form accept numeric and special characters
+h3. Details
+ * 
+*Type:*!https://jira.a1qa.com/secure/viewavatar?size=xsmall&avatarId=25963&avatarType=issuetype|width=16,height=16!  Bug
+ * 
+{*}Fix Version/s:{*}None
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[GregOlsen.PhotoStudio|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+GregOlsen.PhotoStudio]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)
+
+ * 
+*Severity/Importance:*
+3-Average
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open any session(Mini Studio Session, Mini Outdoor Session, Standard Session) from Our sessions
+ # Continue to Book Information page
+ # Scroll to Contact Information
+ # Enter numeric or special characters in alphabetic fields
+ # Click Continue to payment method
+
+*Actual result:* Alphabetic input fields of Contact Form accept numeric and special characters. Please see [^bug 16_GO.mp4]
+
+*Expected result:* Alphabetic input fields should accept alphabetic characters only
+
+*Note:* 
+
+1.Issue is reproducible for all the Sessions in the following fields:
+ * Firstname
+ * Lastname
+ * Company
+ * Address
+ * Apartment
+ * City
+ * Country
+ * Postal Code
+
+2. Same issue is reproducible for Contact page under Connect tab in the following  fields:
+ * Firstname
+ * Lastname
+ * Subject
+ * Message
+
+
+      ;;;","16/May/26 10:10 PM;s.bristy;h2. Book Information: Alphabetic input fields of Contact Form accept numeric and special characters
+
+ 
+h3. Details
+ * 
+*Type:*!https://jira.a1qa.com/secure/viewavatar?size=xsmall&avatarId=25963&avatarType=issuetype|width=16,height=16!  Bug
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[GregOlsen.PhotoStudio|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+GregOlsen.PhotoStudio]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)
+
+ * 
+*Severity/Importance:*
+3-Average
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open any session(Mini Studio Session, Mini Outdoor Session, Standard Session) from Our sessions
+ # Continue to Book Information page
+ # Scroll to Contact Information
+ # Enter numeric or special characters in alphabetic fields
+ # Click Continue to payment method
+
+*Actual result:* Alphabetic input fields of Contact Form accept numeric and special characters. Please see [^bug 16_GO.mp4]
+
+*Expected result:* Alphabetic input fields should accept alphabetic characters only
+
+*Note:* Issue is reproducible for all the Sessions in the following fields:
+ * Firstname
+ * Lastname
+ * Company
+ * Address
+ * Apartment
+ * City
+ * Country
+ * Postal Code;;;"
+Book Information: “Keep me up to date on news” checkbox is selected by default instead of remaining unchecked when book a Session,QATC-993144,3998155,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 11:53 PM,15/May/26 11:53 PM,21/May/26 1:03 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open any session from Our Sessions
+ # Continue to Book Information.
+ # Scroll to Contact Information
+ # Observe the “Keep me up to date on news” checkbox.
+
+*Actual result:* “Keep me up to date on news” checkbox is selected by default instead of remaining unchecked when book a Session. Please see [^bug 15_GO.mp4]
+
+*Expected result:* Checkbox should remain unchecked by default.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 11:53 PM;s.bristy;bug 15_GO.mp4;https://jira.a1qa.com/secure/attachment/2786375/bug+15_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvilk:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Standard Session: Continue to payment method button is misaligned compared to the Contact Information content,QATC-993143,3998144,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 11:40 PM,15/May/26 11:40 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions
+ # Open Standard session
+ # Continue to Book Information
+ # Scroll to the bottom of the page
+ # Observe the Continue to payment method button
+
+*Actual result:* Continue to payment method button is misaligned compared to the Contact Information content. Please see [^bug 14_GO.mp4]
+
+*Expected result:* Continue to payment method button should align properly with the Contact information layout.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 11:39 PM;s.bristy;bug 14_GO.mp4;https://jira.a1qa.com/secure/attachment/2786374/bug+14_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvij4:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Book Information: Session images are swapped between Mini Outdoor and Standard Session on clicking Book button,QATC-993141,3998141,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 11:26 PM,15/May/26 11:26 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Open Sessions page
+ # Click Book Now on Mini Outdoor Session
+ # Observe Session image in Book Session page
+ # Now click Book button
+ # Observe the Session image
+ # Repeat for Standard Session
+ # Compare displayed images
+
+*Actual result:* Session images are swapped between Mini Outdoor and Standard Session on clicking Book button. Please see [^bug 13_GO.mp4]
+
+*Expected result:* Each session should display its corresponding image consistently from book session to book information.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 11:25 PM;s.bristy;bug 13_GO.mp4;https://jira.a1qa.com/secure/attachment/2786372/bug+13_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifviig:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Book Session: Standard Session price changes to $250 after clicking Book Now and total calculation is based on $250 instead of $650,QATC-993139,3998136,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 10:48 PM,15/May/26 10:48 PM,21/May/26 1:05 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Open Sessions page
+ # Observe Standard Session price on session card (650 USD)
+ # Click Book Now for Standard Session
+ # Observe session price in book session
+ # Now Select 2 additional subjects
+ # Click Book button
+ # Observe total price in Book Information
+
+*Actual result:* Standard Session price changes to $250 after clicking Book Now and total calculation is based on $250 instead of $650. Please see [^bug 12_GO.mp4]
+
+*Expected result:* Standard Session price should remain $650 throughout the the process and calculation should use $650 as base price. ","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 10:45 PM;s.bristy;bug 12_GO.mp4;https://jira.a1qa.com/secure/attachment/2786370/bug+12_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvihk:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Book Information: Total price is $350 USD when 2 additional subjects are selected for Mini Studio Session ,QATC-993138,3998133,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 10:10 PM,15/May/26 10:10 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:* 
+ # Go to [https://photostudio.demohoster.com/]
+ # Open Sessions page
+ # Click Book Now for Mini Studio Session
+ # Select 2 additional subjects from dropdown
+ # Click Book
+ # Proceed to Book Information page
+ # Observe Total Price value
+
+{*}Actual result{*}: Total price is $350 USD when 2 additional subjects are selected for Mini Studio Session. Please see [^bug 11_GO.mp4]
+
+*Expected result:* Total price should be (250+55*2= $360 USD) when 2 additional subjects are selected for Mini Studio Session. ","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 10:07 PM;s.bristy;bug 11_GO.mp4;https://jira.a1qa.com/secure/attachment/2786369/bug+11_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvigw:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Sessions: Mini Studio Session “Book Now” button alignment is inconsistent with the session content layout.,QATC-993137,3998132,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 9:28 PM,15/May/26 9:28 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click Sessions.
+ # Observe the Mini Studio Session section.
+ # Observe the “Book Now” button position.
+
+*Actual result:* Mini Studio Session “Book Now” button alignment is inconsistent with the session content layout. Please see [^bug 10_GO.png]
+
+*Expected result:* Book Now button should align properly with the session content as mentioned in requirement.
+
+*Note:* Issue reproduces on other two sessions.(Mini Outdoor Session, Standard Session)","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 9:27 PM;s.bristy;bug 10_GO.png;https://jira.a1qa.com/secure/attachment/2786368/bug+10_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvigo:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Work: Motion gallery page does not open after clicking Motion from the tab,QATC-993128,3998116,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 8:05 PM,15/May/26 8:05 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work
+ # Click Motion 
+
+*Actual result:* Motion gallery page does not open after clicking Motion from the tab. Please see [^bug 9_GO.mp4]
+
+*Expected result:* Motion gallery page should open successfully.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 8:04 PM;s.bristy;bug 9_GO.mp4;https://jira.a1qa.com/secure/attachment/2786349/bug+9_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvid4:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Work: In Portrait gallery, opening a preview image does not consistently display all images from the current page",QATC-993122,3998105,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 7:39 PM,16/May/26 4:09 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work from the top menu
+ # Open Portrait gallery
+ # Click on any preview image from page 1
+ # Observe number of images displayed in the opened view
+ # Repeat for different images on same page
+
+*Actual result:* In Portrait gallery, opening a preview image does not consistently display all images from the current page. Please see [^bug 8_GO.mp4]
+
+*Expected result:* After clicking any preview image, all photos from the current page should be displayed consistently in the opened view.
+
+*Note:* Issue is reproducible for all pages in Portrait gallery.
+ ","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 7:39 PM;s.bristy;bug 8_GO.mp4;https://jira.a1qa.com/secure/attachment/2786341/bug+8_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifviao:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"16/May/26 4:09 PM;s.bristy;h2. Work: In Portrait gallery, opening a preview image does not consistently display all images from the current page
+h3. Details
+ * 
+*Type:*!https://jira.a1qa.com/secure/viewavatar?size=xsmall&avatarId=25963&avatarType=issuetype|width=16,height=16! Bug
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[GregOlsen.PhotoStudio|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+GregOlsen.PhotoStudio]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)
+
+ * 
+*Severity/Importance:*
+2-Major
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work from the top menu
+ # Open Portrait gallery
+ # Click on any preview image from page 1
+ # Observe number of images displayed in the opened view
+ # Repeat for different images on same page
+
+*Actual result:* In Portrait gallery, opening a preview image does not consistently display all images from the current page. Please see [^bug 8_GO.mp4]
+
+*Expected result:* After clicking any preview image, all photos from the current page should be displayed consistently in the opened view.
+
+*Note:* Issue is reproducible on all pages of Portrait Gallery and also occurs in Lifestyle and Travel gallery pages under the Work tab.;;;",
+Work: Portrait gallery preview images 29 and 30 are displayed in incorrect order on Page 3,QATC-993118,3998095,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 7:14 PM,15/May/26 7:14 PM,21/May/26 12:50 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work from the top menu
+ # Open Portrait gallery
+ # Navigate to Page 3
+ # Compare preview image order with requirement document
+ # Observe preview images 29 and 30
+
+*Actual result:* Portrait gallery preview images 29 and 30 are displayed in incorrect order on Page 3. Please see [^bug 7_GO.mp4]
+
+*Expected result:* Preview images should follow the same order as specified in the requirement document.
+
+*Note:* Opened images display correct format after clicking the preview images.
+h2.  ","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 7:13 PM;s.bristy;bug 7_GO.mp4;https://jira.a1qa.com/secure/attachment/2786335/bug+7_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvi8g:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Work: Portrait gallery pagination redirects to Page 2 after clicking Next on Page 3,QATC-993116,3998089,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 6:58 PM,15/May/26 6:58 PM,21/May/26 12:47 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work from the top menu
+ # Open Portrait gallery
+ # Navigate to Page 3 using pagination
+ # Click Next button
+ # Observe opened page
+
+*Actual result:* Portrait gallery pagination redirects to Page 2 after clicking Next on Page 3. Please see [^bug 6_GO.mp4]
+
+*Expected result:* Pagination should redirect to Page 4 after clicking Next on Page 3.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 6:56 PM;s.bristy;bug 6_GO.mp4;https://jira.a1qa.com/secure/attachment/2786330/bug+6_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvi7c:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Work: Portrait gallery preview images do not display photo number tooltip on hover,QATC-993114,3998081,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 6:30 PM,16/May/26 4:17 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work tab from the top menu
+ # Open ""PORTRAIT""
+ # Hover over any preview image
+ # Observe the tooltip text
+
+*Actual result:* Portrait gallery preview images do not display photo number tooltip on hover. Please see [^bug 5_GO.mp4]
+
+*Expected result:* Preview images should display tooltip with corresponding photo number (e.g. p5) on hover.
+
+*Note:* {*}{*}Issue is reproducible for all preview images in Portrait gallery.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 6:30 PM;s.bristy;bug 5_GO.mp4;https://jira.a1qa.com/secure/attachment/2786323/bug+5_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvi60:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,"16/May/26 4:17 PM;s.bristy;h2. Work: Portrait gallery preview images do not display photo number tooltip on hover
+h3. Details
+ * 
+*Type:*!https://jira.a1qa.com/secure/viewavatar?size=xsmall&avatarId=25963&avatarType=issuetype|width=16,height=16!  Bug
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[GregOlsen.PhotoStudio|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+GregOlsen.PhotoStudio]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)
+
+ * 
+*Severity/Importance:*
+4-Minor
+ * 
+*Error Type:*
+GUI
+h3. Description
+*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Hover over Work tab from the top menu
+ # Open ""PORTRAIT""
+ # Hover over any preview image of page 1
+ # Observe the tooltip text
+
+*Actual result:* Portrait gallery preview images do not display photo number tooltip on hover. Please see [^bug 5_GO.mp4]
+
+*Expected result:* Preview images should display tooltip with corresponding photo number (e.g. p5) on hover.
+
+*Note:* Issue is reproducible for all preview images on all pages of Portrait Gallery and also occurs in Lifestyle and Travel galleries under the Work tab.;;;",
+Header: Website logo is missing on the Home page header,QATC-993094,3997914,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 2:58 PM,15/May/26 2:58 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:* 
+ # Go to [https://photostudio.demohoster.com/]
+ # Observe the top-left area of the header.
+
+*Actual result:* Website logo is missing on the Home page header. Please see [^bug 4_GO.png]
+
+*Expected result:* Website logo should be displayed in the header.
+
+*Note:* Issue reproduces on all pages where the header is displayed.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 2:57 PM;s.bristy;bug 4_GO.png;https://jira.a1qa.com/secure/attachment/2786177/bug+4_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvh5c:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Header: Home tab remains highlighted after navigating to next tab,QATC-993093,3997912,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 2:51 PM,15/May/26 2:51 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Click on submenu ""Portrait"" from Work tab
+ # Observe the highlighted menu item in the header
+
+*Actual result:* Home tab remains highlighted after navigating to next tab. Please see [^bug 3_GO.mp4]
+
+*Expected result:* Currently opened tab should be highlighted.
+
+*Note:* Issue reproduces for all navigation tabs.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 2:50 PM;s.bristy;bug 3_GO.mp4;https://jira.a1qa.com/secure/attachment/2786174/bug+3_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvh4w:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Home: Header is not fixed on top while scrolling home page,QATC-993091,3997907,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 2:35 PM,15/May/26 2:35 PM,20/May/26 10:38 PM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Scroll down the Home page.
+ # Observe the header section.
+
+*Actual result:* Header is not fixed on top while scrolling home page. Please see [^bug 2_GO.mp4]
+
+*Expected result:* Header should remain fixed at the top while scrolling.
+
+*Note:* Issue reproduces on all pages.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 2:35 PM;s.bristy;bug 2_GO.mp4;https://jira.a1qa.com/secure/attachment/2786162/bug+2_GO.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvh3s:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Header menu: “Sessions” tab displays before “Connect” tab instead of the required order.,QATC-993089,3997884,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,15/May/26 2:23 PM,15/May/26 2:23 PM,22/May/26 1:14 AM,,1.0,,GregOlsen.PhotoStudio,,0,,"*Steps:*
+ # Go to [https://photostudio.demohoster.com/]
+ # Observe the top header navigation menu.
+ # Compare the displayed tab order with the requirement document.
+
+*Actual result:* “Sessions” tab displays before “Connect” tab instead of the required order. Please see [^bug 1_GO.png]
+
+*Expected result:* ""Connect"" tab should appear before ""Sessions"" tab according to requirements.
+
+*Note:* Issue is reproducible on all pages.","OS: Windows 11 Pro
+
+Browser: Chrome (148.0.7778.168)",,,,,,,,,,Leads and Reporter only,"15/May/26 2:23 PM;s.bristy;bug 1_GO.png;https://jira.a1qa.com/secure/attachment/2786154/bug+1_GO.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifvgyo:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
