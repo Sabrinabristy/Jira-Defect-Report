@@ -1,0 +1,763 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project description,Project url,Priority,Resolution,Assignee,Reporter,Creator,Created,Updated,Last Viewed,Resolved,Affects Version/s,Fix Version/s,Component/s,Due Date,Votes,Labels,Description,Environment,Watchers,Log Work,Original Estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Attachment,Attachment,Custom field ((backup) Browser/s),Custom field ((backup) Exists in the current implementation?),Custom field ((backup) External issue ID - old),Custom field ((backup) Integrator),Custom field ((backup) Issue Occurred On),Custom field ((backup) Issue Status Comment),Custom field ((backup) Platform),Custom field ((backup) Root of the problem),Custom field ((backup) Test Type),Custom field ((backup) Test case priority),Custom field ((backup) Type of Issue),Custom field ((backup) Work Type),"Custom field ((backup, del) Test tasks)","Custom field ((tmp, del) Build/s)","Custom field ((tmp, del?) TestCase Link)",Custom field (Account),Custom field (Actual Result),Custom field (Affected Test Cases),Custom field (Affects Build/s),Custom field (Asana link),Custom field (BT Jira ID),Custom field (BT Project),Custom field (Basecamp Link),Custom field (Billable Category),Custom field (Browser),Custom field (Browser / Environment),Custom field (Browser Version),Custom field (Build/s),Custom field (Business Unit),Custom field (CQ ID),Custom field (CS Project Coordinator),Custom field (Case Study necessity postpone date),Custom field (Client Device),Custom field (Client Device Version),Custom field (Cloud Version),Custom field (Core issue),Custom field (Created By),Custom field (Development),Custom field (End Date),Custom field (Epic Link),Custom field (Epic/Theme),Custom field (Error Type),Custom field (Expected Result),Custom field (Flagged),Custom field (Found by),Custom field (Functionality Changes?),Custom field (Handled By (SGW Tester)),Custom field (Hardware Version),Custom field (Impact),Custom field (Impacted Areas),Custom field (Importance),Custom field (Iteration),Custom field (Level),Custom field (New Original Estimate),Custom field (Next Step),Custom field (Number of candidates),Custom field (Occurrence),Custom field (Original story points),Custom field (Parent Link),Custom field (Partner Contact),Custom field (Payment Status),Custom field (Planned Efforts (FTE)),Custom field (Priority Level),Custom field (Proxy Required),Custom field (RFX Coordinator),Custom field (Rank),Custom field (Rank (Obsolete)),Custom field (Regional Coordinator),Custom field (Related Cases),Custom field (Reported Version),Custom field (Request Info From),Custom field (Revised),Custom field (Router),Custom field (SF Case No),Custom field (SGW Jira ID),Custom field (Severity/Importance),Custom field (Share with),Custom field (Solution),Sprint,Custom field (Start Date),Custom field (Supervisor),Custom field (TVS ID),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Team),Custom field (Team Role),Custom field (Test Type),Custom field (TestLink case),Custom field (Time Category),Custom field (To Attention Of),Custom field (Type of engagement),Custom field (URL),Custom field (Users),Custom field (Version To Fix),Custom field (WSJF),Custom field (Wiki Link),Custom field (Wires Link),Custom field (ZendeskID),Custom field (Обеспечение оборудованием),Comment,Comment
+"Menu Planner: Meals added to Thursday are not displayed in the planner, although their calories are included in the Weekly Calorie Summary",QATC-997999,4008928,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,06/Jun/26 1:46 PM,06/Jun/26 1:46 PM,07/Jun/26 10:45 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to  [https://burgershop.qa-academy.eu/]
+ # Navigate to the Menu page
+ # Add any meal to the Cart.
+ # Open the Cart.
+ # Click Add to Planner for the meal.
+ # Select Thursday and confirm adding the meal.
+ # Navigate to the Weekly Menu Planner page.
+ # Observe the weekdays section and the Weekly Calorie Summary.
+
+*Actual result:* Meals added to Thursday are not displayed in the planner, although their calories are included in the Weekly Calorie Summary. Please see [^bug 10_Burger Shop 2.0.mp4]
+
+*Expected result:* The meal added to Thursday should be displayed in the Weekly Menu Planner and its calories should be correctly reflected in the Weekly Calorie Summary.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"06/Jun/26 1:46 PM;s.bristy;bug 10_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794695/bug+10_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifxbig:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Menu Planner: ""Thursday"" is labeled as ""Tuesday"" in the Weekly Menu Planner",QATC-997998,4008927,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,06/Jun/26 1:22 PM,06/Jun/26 1:22 PM,06/Jun/26 1:22 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop.qa-academy.eu/]
+ # Click on Menu Planner
+ # Scroll down to Weekly Menu Planner section
+ # Observe the list of weekdays.
+ # Check the day labels displayed in the planner
+
+*Actual result:* ""Thursday"" is labeled as ""Tuesday"" in the Weekly Menu Planner. Please see [^bug 9_Burger Shop 2.0.png]
+
+*Expected result:* The Weekly Menu Planner should display Thursday correctly, with each day of the week appearing once with the correct label.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"06/Jun/26 1:22 PM;s.bristy;bug 9_Burger Shop 2.0.png;https://jira.a1qa.com/secure/attachment/2794694/bug+9_Burger+Shop+2.0.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifxbi8:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Add Your Own Meal: Custom meal is created when clicking 'Add to Planner' button of the custom meals instead of only through the 'Add Meal' button,QATC-997997,4008925,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,06/Jun/26 12:54 PM,06/Jun/26 12:54 PM,06/Jun/26 12:54 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop.qa-academy.eu/]
+ # Scroll down to Add Your Own Meal
+ # Fill up all the required fields
+ # Click ""Add Meal"" button
+ # Verify that the custom meal appears in the Available Meals section
+ # Now again fill up all the required fields
+ # Click ""Add to Planner"" button of the custom meal
+ # Observe the Available Meals section
+
+*Actual result:* Custom meal is created when clicking 'Add to Planner' button of the custom meals instead of only through the 'Add Meal' button. Please see [^bug 8_Burger Shop 2.0.mp4]
+
+*Expected result:* The Add Meal button should create the custom meal, and the Add to Planner button should only add that existing meal to the planner without creating another custom meal.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"06/Jun/26 12:53 PM;s.bristy;bug 8_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794692/bug+8_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifxbhs:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Menu Planner: Add Your Own Meal: ""Add to Planner"" button of the newly added custom meal requires ""Add Your Own Meal"" fields to be filled again while clicking the button",QATC-997996,4008923,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,06/Jun/26 12:36 PM,06/Jun/26 12:36 PM,06/Jun/26 12:36 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop.qa-academy.eu/]
+ # Click on Menu Planner 
+ # Scroll down to Add Your Own Meal section
+ # Fill up all the required fields
+ # Click ""Add Meal"" button
+ # Verify that the custom meal appears in the Available Meals section.
+ # Click the ** Add to Planner button of the newly created custom meal.
+ # Observe that the page behavior
+
+*Actual result:* ""Add to Planner"" button of the newly added custom meal requires ""Add Your Own Meal"" fields to be filled again while clicking the button. Please see [^bug 7_Burger Shop 2.0.mp4]
+
+*Expected result:* Clicking Add to Planner for an already created custom meal should directly add that meal to the planner without requiring the user to refill the Add Your Own Meal form.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"06/Jun/26 12:32 PM;s.bristy;bug 7_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794691/bug+7_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifxbhc:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Menu Planner: Send Plan to Email: Email address without domain extension is accepted without validation when ""abc@abc"" is entered in the email field",QATC-997983,4008606,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,06/Jun/26 1:25 AM,06/Jun/26 1:25 AM,06/Jun/26 11:46 AM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to ""[https://burgershop.qa-academy.eu/]""
+ # Click Menu Planner
+ # Fill up all required fields of Weight loss calculator
+ # Click ""Calculate My Calorie Needs"" button
+ # Scroll down to Send Plan to Email section
+ # Enter an email address (abc@abc) without domain extension 
+ # Click Send Weight Loss Plan button
+ # Observe the response
+
+*Actual result:* Email address without domain extension is accepted without validation when ""abc@abc"" is entered in the email field. Please see [^bug 6_Burger Shop 2.0.mp4]
+
+*Expected result:* Email address without a valid domain extension should be validated with an appropriate validation message.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"06/Jun/26 1:11 AM;s.bristy;bug 6_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794660/bug+6_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifx9iw:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu planner: Weight loss plan is not delivered after submitting a valid email address,QATC-997967,4008588,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,05/Jun/26 11:24 PM,05/Jun/26 11:24 PM,06/Jun/26 11:46 AM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to  [https://burgershop.qa-academy.eu/]
+ # Click on Menu Planner
+ # Fill up the Weight Loss Calculator fields
+ # Click ""Calculate My Calorie Needs"" button 
+ # Scroll down to Send Plan to Email section
+ # Enter a valid email address
+ # Click ""Send Weight Loss Plan"" button
+ # Check the submitted email inbox
+
+*Actual result:* Weight loss plan is not delivered after submitting a valid email address. Please see [^bug 5_Burger Shop 2.0.mp4]
+
+*Expected result:* The meal plan is delivered successfully to the submitted email address after sending the request.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"05/Jun/26 11:23 PM;s.bristy;bug 5_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794641/bug+5_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifx9dc:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Menu Planner: Added meal disappears from ""Available meals"" after refreshing the page",QATC-997965,4008585,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,05/Jun/26 11:00 PM,05/Jun/26 11:00 PM,05/Jun/26 11:00 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to  ""[https://burgershop.qa-academy.eu/""|https://burgershop.qa-academy.eu/]
+ # Click on Menu Planner
+ # Scroll down to Add Your Own Meal form
+ # Enter valid inputs in the available fields
+ # Click Add Meal button
+ # Verify that the added meal is displayed on the page
+ # Refresh the page.
+ # Observe the ""Available meals""
+
+*Actual result:* Added meal disappears from ""Available meals"" after refreshing the page. Please see [^bug 4_Burger Shop 2.0.mp4]
+
+*Expected result:* The added meal should display on the page after the refresh.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"05/Jun/26 10:59 PM;s.bristy;bug 4_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794639/bug+4_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifx9co:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Menu Planner: The data in the ""Add your own meal"" input fields does not persist on page refresh",QATC-997957,4008569,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,05/Jun/26 9:54 PM,05/Jun/26 9:54 PM,05/Jun/26 9:54 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to  ""[https://burgershop.qa-academy.eu/]""
+ # Click on Menu Planner 
+ # Scroll down to ""Add Your Own Meal"" form
+ # Enter values into the available input fields
+ # Now refresh the page
+ # Observe the input fields
+
+*Actual result:* The data in the ""Add your own meal"" input fields does not persist on page refresh. Please see [^bug 3_Burger Shop 2.0.mp4]
+
+*Expected result:* Previously entered values in the Add Your Own Meal input fields remain available after the page refreshes.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"05/Jun/26 9:53 PM;s.bristy;bug 3_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794631/bug+3_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifx994:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Wok: Page does not open after clicking the Wok menu instead reloads the current page,QATC-997946,4008543,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,05/Jun/26 7:38 PM,05/Jun/26 7:38 PM,05/Jun/26 8:03 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to  ""[https://burgershop.qa-academy.eu/""|https://burgershop.qa-academy.eu/]
+ # Navigate to Wok menu
+ # Click on Wok
+ # Observe the page behavior
+
+*Actual result:* Page does not open after clicking the Wok menu instead reloads the current page. Please see [^bug 2_Burger Shop 2.0.mp4]
+
+*Expected result:* Wok page should be open with corresponding Wok products.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"05/Jun/26 7:33 PM;s.bristy;bug 2_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794611/bug+2_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifx93c:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Sauces: ""404 Not Found"" error page opens after clicking the sauces menu ",QATC-997945,4008541,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,05/Jun/26 7:01 PM,05/Jun/26 7:01 PM,05/Jun/26 8:03 PM,,2.0,,Burgershop,,0,,"*Steps:*
+ # Go to ""[https://burgershop.qa-academy.eu/""|https://burgershop.qa-academy.eu/]
+ # Navigate to sauces menu
+ # Click on Sauces
+ # Observe the displayed page
+
+*Actual result:* ""404 Not Found"" error page opens after clicking the sauces menu. Please see [^bug 1_Burger Shop 2.0.mp4]
+
+*Expected result:* The Sauces page should display the available sauce products and related information.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"05/Jun/26 6:57 PM;s.bristy;bug 1_Burger Shop 2.0.mp4;https://jira.a1qa.com/secure/attachment/2794610/bug+1_Burger+Shop+2.0.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifx92w:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Footer: Social media icons do not navigate to corresponding social media pages rather redirects to the current page URL with a # anchor (e.g., planner.php#).",QATC-996610,4005879,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,01/Jun/26 11:33 PM,03/Jun/26 10:00 AM,05/Jun/26 12:07 AM,03/Jun/26 10:00 AM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu/]
+ # Scroll to the footer section.
+ # Click the Facebook icon.
+ # Click the Instagram icon.
+ # Click the Twitter icon.
+ # Observe the page behavior.
+
+*Actual result:* Social media icons do not navigate to corresponding social media pages rather redirects to the current page URL with a {{#}} anchor (e.g., {{{}planner.php#{}}}). Please see [^bug 37_Burger Shop.mp4]
+
+*Expected result:* Each social media icon should redirect users to the corresponding social media profile or page.
+
+*Note:* Issue is reproducible on Contact page.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"01/Jun/26 11:30 PM;s.bristy;bug 37_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2792256/bug+37_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwsuo:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Buttons layout becomes inconsistent when multiple items are added,QATC-996600,4005856,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,01/Jun/26 7:57 PM,04/Jun/26 11:43 PM,04/Jun/26 11:43 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu/]
+ # Add 1 item to the cart and open cart panel.
+ # Observe spacing between action buttons (e.g., Add to Planner, Clear Cart, Checkout).
+ # Add 2 items and observe layout consistency.
+ # Add more than 2 items (e.g., 3–5 items).
+ # Observe cart button alignment and spacing changes.
+
+*Actual result:* Buttons layout becomes inconsistent when multiple items are added. Please see [^bug 36_Burger Shop.mp4]
+
+*Expected result:* All cart action buttons should maintain consistent spacing and alignment regardless of the number of items in the cart.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"01/Jun/26 7:56 PM;s.bristy;bug 36_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2792236/bug+36_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwspk:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Header: The main navigation items (Home, Contacts, About Us, Menu Planner) do not display any active or selected state after navigation",QATC-996596,4005839,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,01/Jun/26 7:29 PM,03/Jun/26 10:26 AM,03/Jun/26 11:59 AM,03/Jun/26 10:26 AM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu/]
+ # Click Home.
+ # Observe the header navigation.
+ # Click Contacts, About Us, and Menu Planner one by one.
+ # Observe the appearance of the selected navigation item after each page change.
+ # Compare this behavior with the menu category navigation (Burgers, Snacks, Pizza, etc.), which displays a visual selection state.
+
+*Actual result:* The main navigation items (Home, Contacts, About Us, Menu Planner) do not display any active or selected state after navigation. Please see [^bug 35_Burger Shop.mp4]
+
+*Expected result:* The currently active page should be visually highlighted (e.g., active color, background, bold styling, or active underline) so users can easily identify their current location within the website.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"01/Jun/26 7:28 PM;s.bristy;bug 35_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2792231/bug+35_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwsls:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Multiple meals in the Available Meals section display images that do not correspond to their meal names,QATC-996593,4005832,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,01/Jun/26 7:12 PM,03/Jun/26 10:59 AM,07/Jun/26 10:49 PM,03/Jun/26 10:59 AM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu/]
+ # Open the Menu Planner page.
+ # Scroll to the Available Meals section.
+ # Observe the images displayed for:
+ ** Chicken Stir Fry
+ ** Veggie Pizza
+ ** Quinoa Bowl
+ # Compare the images with the corresponding meal names
+
+*Actual result:* Multiple meals in the Available Meals section display images that do not correspond to their meal names. Please see [^bug 34_Burger Shop.mp4]
+
+*Expected result:* Each meal should display an image that accurately represents the corresponding food item.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"01/Jun/26 7:12 PM;s.bristy;bug 34_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2792223/bug+34_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwsk8:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Menu Planner: ""Add to Planner"" buttons of Available Meals display inconsistent sizes on iPad Mini viewport",QATC-996592,4005827,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,01/Jun/26 7:03 PM,04/Jun/26 11:42 PM,04/Jun/26 11:42 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Chrome DevTools.
+ # Select ** iPad Mini (768 × 1024) viewport.
+ # Navigate to Menu Planner page.
+ # Scroll to the Available Meals section.
+ # Observe the ""Add to Planner"" buttons across multiple meal cards.
+
+*Actual result:* ""Add to Planner"" buttons of Available Meals display inconsistent sizes on iPad Mini viewport. Please see [^bug 33_Burger Shop.png]
+
+*Expected result:* All ""Add to Planner"" buttons should maintain a consistent size and alignment across meal cards to ensure a uniform and responsive user interface.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"01/Jun/26 7:02 PM;s.bristy;bug 33_Burger Shop.png;https://jira.a1qa.com/secure/attachment/2792221/bug+33_Burger+Shop.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwsjc:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Burgers: Product cards become misaligned on iPad Mini viewport,QATC-996591,4005825,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,01/Jun/26 6:50 PM,04/Jun/26 11:41 PM,04/Jun/26 11:41 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Chrome DevTools.
+ # Select iPad Mini (768 × 1024) viewport.
+ # Navigate to the Burgers category.
+ # Observe the product card grid layout.
+
+*Actual result:* Product cards become misaligned on iPad Mini viewport. Please see [^bug 32_Burger Shop.mp4]
+
+*Expected result:* All product cards should maintain consistent alignment, spacing, and height within the grid regardless of screen size. Items in the same row should remain properly aligned.
+
+*Note:* Same issue reproducible in snacks, shawarma, Wok, desserts and sauces pages.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"01/Jun/26 6:50 PM;s.bristy;bug 32_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2792219/bug+32_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwsiw:",9223372036854775807,,,,,,,,,3-Average,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Weight Loss Calculator: User input data is not retained after page reload or navigation,QATC-996452,4005390,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,31/May/26 11:19 PM,04/Jun/26 11:40 PM,05/Jun/26 8:42 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Menu planner page
+ # Go to Weight Loss Calculator section
+ # Enter valid data to all the fields
+ # Click “Calculate My Calorie Needs”
+ # Navigate to another page (e.g., Home or Contacts)
+ # Return to Menu Planner page
+
+*Actual result:* User input data is not retained after page reload or navigation. Please see [^bug 31_Burger Shop.mp4]
+
+*Expected result:* User input values should remain persistent after page reload or navigation","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 11:18 PM;s.bristy;bug 31_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791950/bug+31_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwpx4:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Weekly Menu Planner: Day columns become misaligned when many meals are added to a planner day,QATC-996437,4005375,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,31/May/26 10:00 PM,04/Jun/26 11:40 PM,04/Jun/26 11:40 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add multiple meals to Friday (or another day) in the Weekly Menu Planner
+ # Continue adding meals until the day column becomes significantly taller than the others
+ # Now open Menu planner page
+ # Observe the planner layout
+
+*Actual result:* Day columns become misaligned when many meals are added to a planner day. Please see [^bug 30_Burger Shop.mp4]
+
+*Expected result:* The weekly planner layout should remain properly aligned regardless of the number of meals added to a day. All days should remain in their designated positions within the planner.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 10:00 PM;s.bristy;bug 30_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791931/bug+30_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwpts:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Item controls become misaligned causing remove icons to disappear when cart contains many items,QATC-996433,4005371,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,31/May/26 9:29 PM,04/Jun/26 11:38 PM,04/Jun/26 11:38 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add a large number of items to the cart (e.g., 30 or more items)
+ # Open the cart panel
+ # Scroll through the cart contents
+
+*Actual result:* Item controls become misaligned causing remove icons to disappear when cart contains many items. Please see [^bug 29_Burger Shop.mp4]
+
+*Expected result:* Cart layout should remain properly aligned regardless of the number of items in the cart and Remove (×) icons should remain visible and accessible for all cart items.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 9:29 PM;s.bristy;bug 29_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791927/bug+29_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwpsw:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Menu Planner: Daily calorie limit displays ""NaN kcal"" when Set Limit is clicked with an empty value",QATC-996400,4005322,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,31/May/26 6:52 PM,04/Jun/26 7:53 PM,04/Jun/26 7:56 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Menu Planner page
+ # Go to the Weight Loss Calculator section
+ # Clear the Set Daily Calorie Limit field
+ # Click Set Limit
+ # Observe the Weekly Menu Planner section
+
+*Actual result:* Daily calorie limit displays ""NaN kcal"" when Set Limit is clicked with an empty value. Please see [^bug 28_Burger Shop.mp4]
+
+*Expected result:* The system should Prevent empty calorie limit submission and display an appropriate validation message instead of display ""NaN kcal"" values anywhere in the planner.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 6:51 PM;s.bristy;bug 28_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791893/bug+28_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwpi0:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Sauce calorie total is not updated when quantity of the same sauce item is increased,QATC-996325,4005246,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,31/May/26 12:07 PM,03/Jun/26 11:40 AM,01/Jun/26 11:09 PM,03/Jun/26 11:40 AM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open the Sauces category
+ # Add a sauce item to the cart (Classic Tomato Ketchup)
+ # Note the displayed calorie value
+ # Increase the quantity of the same sauce item using the ""+"" button
+ # Observe the calorie total
+
+*Actual result:* Sauce calorie total is not updated when quantity of the same sauce item is increased. Please see [^bug 27_Burger Shop.mp4]
+
+*Expected result:* The calorie value should increase proportionally based on the selected quantity.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 12:06 PM;s.bristy;bug 27_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791796/bug+27_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwp14:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Total calories do not match displayed cart item calories after quantity updates,QATC-996324,4005245,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,31/May/26 12:01 PM,03/Jun/26 12:05 PM,01/Jun/26 11:09 PM,03/Jun/26 12:05 PM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add a meal item to the cart (e.g., Classic Cheeseburger)
+ # Observe the calorie value displayed for the cart item
+ # Increase the item quantity using the ""+"" button
+ # Observe the total calories displayed at the bottom of the cart
+
+*Actual result:* Total calories do not match displayed cart item calories after quantity updates. Please see [^bug 26_Burger Shop.mp4]
+
+*Expected result:* The cart total calories should equal the sum of all displayed cart item calories.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 12:01 PM;s.bristy;bug 26_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791795/bug+26_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwp0w:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Cart: ""Cart is Full!"" message is displayed when clicking Checkout with an empty cart",QATC-996313,4005234,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Fixed,,s.bristy,s.bristy,31/May/26 11:18 AM,04/Jun/26 6:00 PM,05/Jun/26 3:32 PM,04/Jun/26 6:00 PM,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Ensure the cart is empty
+ # Open the cart
+ # Click Checkout button
+
+*Actual result:* ""Cart is Full!"" message is displayed when clicking Checkout with an empty cart. Please see [^bug 25_Burger Shop.mp4]
+
+*Expected result:* System should display an appropriate message such as ""Cart is empty!"" or ""Please add items before checkout.""","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 11:18 AM;s.bristy;bug 25_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791783/bug+25_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwoyg:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Meal items display broken image/error placeholder icons instead of meal images.,QATC-996311,4005232,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,31/May/26 11:06 AM,04/Jun/26 11:36 PM,04/Jun/26 11:36 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add any meal to cart
+ # Open cart panel
+ # Observe item image section
+
+*Actual result:* Meal items display broken image/error placeholder icons instead of meal images. Please see [^bug 24_Burger Shop.mp4]
+
+*Expected result:* Cart should display the corresponding meal image for each cart item.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 11:03 AM;s.bristy;bug 24_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791780/bug+24_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwoy0:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Mobile view: Header elements Header elements including the cart icon, user account section, username, and navigation controls appear crowded and partially overlap each other in the mobile viewport. overlap make the navigation area crowded ",QATC-996262,4005137,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,31/May/26 12:26 AM,03/Jun/26 11:48 AM,02/Jun/26 12:01 AM,03/Jun/26 11:48 AM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open browser Developer Tools
+ # Select iPhone SE viewport (375×667)
+ # Observe the page header and navigation area
+
+*Actual result:* Header elements including the cart icon, user account section, username, and navigation controls overlap make the navigation area crowded. Please see [^bug 23_Burger Shop.png] 
+
+*Expected result:* All header elements should remain properly aligned, spaced, and fully visible without overlapping in mobile view.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"31/May/26 12:25 AM;s.bristy;bug 23_Burger Shop.png;https://jira.a1qa.com/secure/attachment/2791718/bug+23_Burger+Shop.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwocw:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"01/Jun/26 2:55 PM;s.bristy;h2. Mobile view: Header elements including the cart icon, user account section, username, and navigation controls overlap make the navigation area crowded
+h3. Details
+ 
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[Burgershop|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+Burgershop]
+ * 
+{*}Security Level:{*}Leads and Reporter only (Security level Leads and Reporter)
+ * 
+*Labels:*
+None
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)
+
+ * 
+*Severity/Importance:*
+2-Major
+ * 
+*Error Type:*
+GUI
+h3. Description
+*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open browser Developer Tools
+ # Select iPhone SE viewport (375×667)
+ # Observe the page header and navigation area
+
+*Actual result:* Header elements including the cart icon, user account section, username, and navigation controls overlap make the navigation area crowded. Please see [^bug 23_Burger Shop.png] 
+
+*Expected result:* All header elements should remain properly aligned, spaced, and fully visible without overlapping in mobile view.;;;",
+Mobile view: Horizontal menu categories overflow screen width and require horizontal scrolling,QATC-996257,4005132,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,31/May/26 12:00 AM,04/Jun/26 1:15 PM,04/Jun/26 10:23 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open browser developer tools
+ # Switch to iPhone SE viewport (375×667)
+ # Open Home page
+ # Observe category menu section
+
+*Actual result:* Horizontal menu categories overflow screen width and require horizontal scrolling. Please see [^bug 22_Burger Shop.mp4]
+
+*Expected result:* Menu categories should be displayed responsively within the mobile viewport without affecting usability.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"31/May/26 12:00 AM;s.bristy;bug 22_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791712/bug+22_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwobs:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Checkout: Order Form does not validate Name, Phone and Address fields during order placement",QATC-996253,4005127,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 11:43 PM,04/Jun/26 11:35 PM,04/Jun/26 11:35 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add an item to cart
+ # Open Checkout
+ # Type special character in Name and Address fields
+ # Type alphabet in Phone field
+ # Click Place Order button
+
+*Actual result:* Order Form does not validate Name, Phone and Address fields during order placement. Please see [^bug 21_Burger Shop.mp4]
+
+*Expected result:* The system should validate Name, Phone and Address fields before processing the order.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:43 PM;s.bristy;bug 21_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791707/bug+21_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwoao:",9223372036854775807,,,,,,,,,1-Critical,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Calorie badge displays calorie value of the most recently added item instead of total cart calories,QATC-996252,4005126,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 11:33 PM,04/Jun/26 11:34 PM,04/Jun/26 11:34 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add a meal with one calorie value
+ # Add another meal with a different calorie value
+ # Observe the calorie badge in the cart
+
+*Actual result:* Calorie badge displays calorie value of the most recently added item instead of total cart calories. Please see [^bug 20_Burger Shop.mp4]
+
+*Expected result:* The calorie badge should display the total calories of all items currently in the cart.
+
+*Note:* Cart icon overlaps and partially blocks the calorie badge view.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:33 PM;s.bristy;bug 20_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791706/bug+20_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwoag:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Header: Burger Shop logo text is displayed as an underlined hyperlink ,QATC-996250,4005124,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,FAD,,s.bristy,s.bristy,30/May/26 11:24 PM,03/Jun/26 11:54 AM,04/Jun/26 10:23 PM,03/Jun/26 11:54 AM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Observe the Burger Shop text in the header
+
+*Actual result:* Burger Shop logo text is displayed as an underlined hyperlink. Please see [^bug 19_Burger Shop.png]
+
+*Expected result:* Brand/logo text should follow intended design styling and not display unnecessary hyperlink underlining.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:24 PM;s.bristy;bug 19_Burger Shop.png;https://jira.a1qa.com/secure/attachment/2791704/bug+19_Burger+Shop.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwoa0:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"About Us: Our story intro paragraph states the business started in 2015, while the footer states since 2010",QATC-996249,4005123,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 11:21 PM,04/Jun/26 11:33 PM,05/Jun/26 12:07 AM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open About Us page
+ # Observe the ""Our Story"" section
+ # Observe the footer information
+
+*Actual result:* Our story intro paragraph states the business started in 2015, while the footer states since 2010. Please see [^bug 18_Burger Shop.mp4]
+
+*Expected result:* Business information should be consistent across the website.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:20 PM;s.bristy;bug 18_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791703/bug+18_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo9s:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Burger Shop: Unexpected ""<"" and ""$0"" text is displayed below menu items",QATC-996247,4005121,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 11:12 PM,04/Jun/26 11:32 PM,04/Jun/26 11:32 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Navigate pages and menu categories
+ # Scroll below menu items
+
+*Actual result:* Unexpected ""<"" and ""$0"" text is displayed below menu items. Please see [^bug 17_Burger Shop.png]
+
+*Expected result:* No unintended HTML characters or placeholder values should be visible to users.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:12 PM;s.bristy;bug 17_Burger Shop.png;https://jira.a1qa.com/secure/attachment/2791701/bug+17_Burger+Shop.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo9c:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Sauces Menu: Items displays volume badges (ml) instead of calorie values during meal browsing,QATC-996245,4005118,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 11:05 PM,04/Jun/26 11:32 PM,04/Jun/26 11:32 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open the Sauces category
+ # Observe sauce item information
+
+*Actual result:* Items displays volume badges (ml) instead of calorie values during meal browsing. Please see [^bug 16_Burger Shop.png]
+
+*Expected result:* Sauce items should display calorie values consistent with other menu items.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:05 PM;s.bristy;bug 16_Burger Shop.png;https://jira.a1qa.com/secure/attachment/2791699/bug+16_Burger+Shop.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo8o:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Combos: Menu items do not display calorie values during Combos meal browsing,QATC-996244,4005117,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 11:01 PM,04/Jun/26 11:31 PM,04/Jun/26 11:31 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open the *Combos* category
+ # Observe the displayed combo meals
+
+*Actual result:* Menu items do not display calorie values during Combos meal browsing. Please see [^bug 15_Burger Shop.png]
+
+*Expected result:* All meals should display calorie information.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:00 PM;s.bristy;bug 15_Burger Shop.png;https://jira.a1qa.com/secure/attachment/2791698/bug+15_Burger+Shop.png",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo8g:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Checkout: Close ""X"" icon is not clickable after opening the checkout page",QATC-996239,4005112,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 9:55 PM,04/Jun/26 11:31 PM,04/Jun/26 11:31 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add any item to cart
+ # Open the cart
+ # Click Checkout
+ # In the checkout modal, try to click the Close icon
+
+*Actual result:* Close icon is not clickable when user attempts to close the checkout window. Please see [^bug 14_Burger Shop.mp4]
+
+*Expected result:* The Close icon should be clickable and should close the checkout modal immediately without any issues.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 9:55 PM;s.bristy;bug 14_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791692/bug+14_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo7c:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+"Checkout: System redirects user to Home page instead of simulating order processing when clicking ""Place Order"" button",QATC-996231,4005104,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 9:14 PM,04/Jun/26 11:29 PM,04/Jun/26 11:29 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add items into cart
+ # Proceed to Checkout
+ # Fill up required fields
+ # Choose any payment method
+ # Click Place Order button
+
+*Actual result:* System redirects user to Home page instead of simulating order processing when clicking ""Place Order"" button. Please see [^bug 13_Burger Shop.mp4]
+
+*Expected result:* System should simulate order processing according to requirements.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 9:13 PM;s.bristy;bug 13_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791684/bug+13_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo5k:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Displayed calorie values do not match with meal calorie information ,QATC-996228,4005101,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Fixed,,s.bristy,s.bristy,30/May/26 8:57 PM,04/Jun/26 6:05 PM,04/Jun/26 11:27 PM,04/Jun/26 6:05 PM,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add meals into cart
+ # Observe calorie values in cart
+ # Compare the calorie value with meal information
+
+*Actual result:* Displayed calorie values do not match with meal calorie information. Please see [^bug 12_Burger Shop.mp4]
+
+*Expected result:* Cart calories should match actual meal calorie values.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 8:57 PM;s.bristy;bug 12_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791681/bug+12_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo4w:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Cart: Plus button double-increments (1 to 3) on single click,QATC-996220,4005092,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Fixed,,s.bristy,s.bristy,30/May/26 7:33 PM,04/Jun/26 6:05 PM,04/Jun/26 11:45 PM,04/Jun/26 6:05 PM,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Add any item into cart
+ # Click plus button repeatedly
+
+*Actual result:* Plus button double-increments (1 to 3) on single click. Please see [^bug 11_Burger Shop.mp4]
+
+*Expected result:* The quantity should increase sequentially by 1 (1 to 2) on each click.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 7:33 PM;s.bristy;bug 11_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791671/bug+11_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo2w:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Weight Loss Calculator displays inconsistent calorie values across different weight loss speed inputs,QATC-996218,4005090,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Fixed,,s.bristy,s.bristy,30/May/26 7:04 PM,04/Jun/26 6:05 PM,05/Jun/26 8:03 PM,04/Jun/26 6:05 PM,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Menu Planner page
+ # Go to Weight loss calculator
+ # Enter valid user data:
+ ** Current Weight = 60
+ ** Target Weight = 50
+ ** Height = 160
+ ** Age = 27
+ ** Gender = Male
+ ** Activity Level = Sedentary
+ # Set Weight Loss Speed = 0.1 kg/week
+ # Click Calculate My Calorie Needs
+ # Note Weight Loss Calories value
+ # Change Weight Loss Speed to 1.2 kg/week
+ # Click Calculate My Calorie Needs again
+ # Compare results
+
+*Actual result:* Weight Loss Calculator displays inconsistent calorie values across different weight loss speed inputs. Please see [^bug 10_Burger Shop.mp4]
+
+*Expected result:* Calorie values should remain logically decreasing/increasing based on formula.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 7:03 PM;s.bristy;bug 10_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791669/bug+10_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo2g:",9223372036854775807,,,,,,,,,1-Critical,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Time to Reach Goal displays negative duration when Target Weight is greater than Current Weight,QATC-996215,4005085,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 5:58 PM,04/Jun/26 10:45 PM,04/Jun/26 10:45 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Menu Planner page
+ # Go to Weight loss calculator 
+ # Enter Target weight 60 greater than Current weight 54
+
+ # Enter valid inputs in other required fields
+ # Click Calculate My Calorie Needs button
+
+*Actual result:* Time to Reach Goal displays negative duration when Target Weight is greater than Current Weight. Please see [^bug 9_Burger Shop.mp4]
+
+*Expected result:* System should display a validation message indicating that the target weight is greater than the current weight and represents weight gain rather than weight loss.
+
+ ","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 5:56 PM;s.bristy;bug 9_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791666/bug+9_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwo1c:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Weight Loss Calculator accepts values below minimum and above maximum allowed limits through manual input,QATC-996179,4005046,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 1:05 PM,04/Jun/26 10:44 PM,04/Jun/26 10:44 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Menu Planner page
+ # Enter values lower than allowed limits in Current Weight, Target Weight, Height, Age and Weight Loss Speed fields
+ # Click “Calculate My Calorie Needs” button
+ # Observe Calorie plan calculation
+ # Then enter values exceeding allowed limits in Current Weight, Target Weight, Height, Age and Weight Loss Speed fields
+ # Click “Calculate My Calorie Needs” button 
+ # Observe Calorie plan calculation
+
+*Actual result:* Weight Loss Calculator accepts values below minimum and above maximum allowed limits through manual input. Please see [^bug 8_Burger Shop.mp4]
+
+*Expected result:* System should prevent values below minimum and above maximum allowed limits and display a validation message.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 1:00 PM;s.bristy;bug 8_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791620/bug+8_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwnso:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Weight Loss Calculator input fields accept manually entered negative numeric values and generates negative calorie plans.,QATC-996176,4005043,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 12:26 PM,04/Jun/26 10:41 PM,05/Jun/26 8:03 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Menu Planner page
+ # Enter negative values in Current Weight, Target Weight, Height, Age and Weight Loss Speed fields
+ # Select any dropdown option from Gender and activity level
+ # Click “Calculate My Calorie Needs” button
+ # Observe Calorie plan calculations
+
+*Actual result:* Weight Loss Calculator input fields accept manually entered negative numeric values and generates negative calorie plans. Please see [^bug 7_Burger Shop.mp4]
+
+*Expected result:* System should reject negative numeric inputs.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 12:24 PM;s.bristy;bug 7_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791616/bug+7_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwns0:",9223372036854775807,,,,,,,,,1-Critical,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Weekly Menu Planner daily calorie badge displays only the last added meal calorie when multiple meals are planned for the same day,QATC-996174,4005041,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,30/May/26 12:01 PM,03/Jun/26 12:20 PM,05/Jun/26 8:04 PM,03/Jun/26 12:20 PM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Navigate to Burgers menu
+ # Add Classic Cheeseburger (720 kcal) to cart
+ # Then Navigate to Snacks menu
+ # Add Crispy French Fries (365 kcal) to cart
+ # Go to cart add both items to any day (Monday) Planner 
+ # Go to Menu Planner page
+ # Observe the calorie badge displayed for Monday
+
+*Actual result:* Weekly Menu Planner daily calorie badge displays only the last added meal calorie when multiple meals are planned for the same day. Please see [^bug 6_Burger Shop.mp4]
+
+*Expected result:* The calorie badge should display the total calories for all meals planned for that day.
+
+ ","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 11:58 AM;s.bristy;bug 6_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791614/bug+6_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwnrk:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Menu Planner: Available Meals: “Add to Planner” button adds meals into cart instead of Weekly Menu Planner,QATC-996169,4004958,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,30/May/26 12:39 AM,04/Jun/26 10:38 PM,05/Jun/26 8:04 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Menu Planner page
+ # Scroll to Available Meals section
+ # Click “Add to Planner” on any meal
+
+*Actual result:*  “Add to Planner” button adds meals into cart instead of Weekly Menu Planner. Please see [^bug 4_Burger Shop.mp4]
+
+*Expected result:* Meal should be added directly into Weekly Planner according to button label.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 12:39 AM;s.bristy;bug 4_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791608/bug+4_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwn94:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Footer: Business hours and contact email do not match Contacts page information,QATC-996168,4004956,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,30/May/26 12:26 AM,03/Jun/26 12:22 PM,05/Jun/26 12:06 AM,03/Jun/26 12:22 PM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open any page
+ # Scroll down to Footer
+ # Observe Opening Hours and Email in Contact us
+ # Now Open Contacts page
+ # Compare business hours and email with footer information
+
+*Actual result:* Business hours and contact email do not match Contacts page information. Please see [^bug 2_Burger Shop.mp4]
+
+*Expected result:* Business information should remain consistent across all pages.
+
+*Note:* Business hours in About Us page is also do not match with Contacts Page and footer.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"30/May/26 12:22 AM;s.bristy;bug 2_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791607/bug+2_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwn8o:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,,
+Snacks Menu: Crispy French Fries and Loaded Potato Wedges items display an empty image area while other snacks items display animated icons.,QATC-996120,4004893,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,29/May/26 10:13 PM,04/Jun/26 10:34 PM,04/Jun/26 10:34 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Snacks category
+ # Observe Crispy French Fries and Loaded Potato Wedges items
+
+*Actual result:* Crispy French Fries and Loaded Potato Wedges items display an empty image area while other snacks items display animated icons. Please see [^bug 5_Burger Shop]
+
+*Expected result:* All meal items should display proper visual content consistently.
+
+*Note:* Same issue reproducible for Garlic Aioli item in Sauces menu page.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"29/May/26 10:11 PM;s.bristy;bug 5_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791533/bug+5_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,GUI,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwmuo:",9223372036854775807,,,,,,,,,4-Minor,,,,,,,,,,,,,,,,,,,,0.0,,,,,"29/May/26 10:23 PM;s.bristy;h2. Snacks Menu: Crispy French Fries and Loaded Potato Wedges items display an empty image area while other snacks items display animated icons.
+h3. Details
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[Burgershop|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+Burgershop]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)
+
+ * 
+*Severity/Importance:*
+4-Minor
+ * 
+*Error Type:*
+GUI
+h3. Description
+*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open Snacks category
+ # Observe Crispy French Fries and Loaded Potato Wedges items
+
+*Actual result:* Crispy French Fries and Loaded Potato Wedges items display an empty image area while other snacks items display animated icons. Please see [^bug 5_Burger Shop.mp4]
+
+*Expected result:* All meal items should display proper visual content consistently.
+
+*Note:* Same issue reproducible for Garlic Aioli item in Sauces menu page.;;;",
+About Us: Footer is not displayed when opening the About Us page,QATC-996103,4004873,Bug,Postponed,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,29/May/26 9:20 PM,03/Jun/26 12:29 PM,05/Jun/26 12:06 AM,,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open About Us page
+ # Scroll to page bottom
+
+*Actual result:* Footer is not displayed when opening the About Us page. Please see [^bug 4_Burger Shop]
+
+*Expected result:* Footer should display across all pages.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,,,,,,,,Leads and Reporter only,"29/May/26 9:19 PM;s.bristy;bug 4_Burger Shop .mp4;https://jira.a1qa.com/secure/attachment/2791503/bug+4_Burger+Shop+.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwmq8:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"29/May/26 11:16 PM;s.bristy;This ticket is a duplicate of [QATC-996091]. Please close or mark this ticket as a duplicate.
+
+ ;;;","03/Jun/26 12:29 PM;a3.khan;This issue is closed;;;"
+About Us: Footer is not displayed when opening the About Us page,QATC-996099,4004869,Bug,Closed,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,29/May/26 9:15 PM,03/Jun/26 12:29 PM,04/Jun/26 10:27 PM,03/Jun/26 12:27 PM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open About Us page
+ # Scroll to page bottom
+
+*Actual result:* Footer is not displayed when opening the About Us page. Please see [^bug 4_Burger Shop]
+
+*Expected result:* Footer should display across all pages.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"29/May/26 9:12 PM;s.bristy;bug 4_Burger Shop .mp4;https://jira.a1qa.com/secure/attachment/2791497/bug+4_Burger+Shop+.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwmpc:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"29/May/26 11:15 PM;s.bristy;This ticket is a duplicate of [QATC-996091]. Please close or mark this ticket as a duplicate.;;;",
+Sauces Menu: Footer section is not displayed when opening the Sauces page,QATC-996091,4004861,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,29/May/26 9:06 PM,04/Jun/26 10:32 PM,04/Jun/26 10:32 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open any page (Home/Contacts/About us/Menu Planner)
+ # Navigate to Sauces category
+ # Scroll to page bottom
+
+*Actual result:* Footer section is not displayed when opening the Sauces page. Please see [^bug 3_Burger Shop]
+
+*Expected result:* Footer should display across all pages.
+
+ ","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"04/Jun/26 10:32 PM;s.bristy;About Us_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2794161/About+Us_Burger+Shop.mp4","29/May/26 9:06 PM;s.bristy;bug 3_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791487/bug+3_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwmnk:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"29/May/26 11:04 PM;s.bristy;h2. Sauces Menu: Footer section is not displayed when opening the Sauces page
+ 
+h3. Details
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[Burgershop|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+Burgershop]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)
+
+ * 
+*Severity/Importance:*
+2-Major
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open any page (Home/Contacts/About us/Menu Planner)
+ # Navigate to Sauces category
+ # Scroll to page bottom
+
+*Actual result:* Footer section is not displayed when opening the Sauces page. Please see [^bug 3_Burger Shop.mp4]
+
+*Expected result:* Footer should display across all pages.
+
+*Note:* Same issue is reproducible on the About Us page.;;;","04/Jun/26 10:32 PM;s.bristy;About Us page issue resolved. Please see [^About Us_Burger Shop.mp4];;;"
+About Us: Cart panel is not accessible,QATC-996066,4004833,Bug,Resolved,QATC,Training Center,software,a.golubovich,,,Major,Duplicate,,s.bristy,s.bristy,29/May/26 8:09 PM,03/Jun/26 12:32 PM,05/Jun/26 12:06 AM,03/Jun/26 12:32 PM,1.0,,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open About Us page
+ # Click cart icon
+
+*Actual result:* Cart panel is not accessible. Please see [^bug 2_Burger Shop]
+
+*Expected result:* Cart should remain accessible from every website page.","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"29/May/26 8:08 PM;s.bristy;bug 2_Burger Shop .mp4;https://jira.a1qa.com/secure/attachment/2791456/bug+2_Burger+Shop+.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwmhk:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"29/May/26 11:18 PM;s.bristy;This ticket is a duplicate of [QATC-996061]. Please close or mark this ticket as a duplicate.;;;",
+Sauces Menu: Cart panel is not accessible across website pages ,QATC-996061,4004828,Bug,Open,QATC,Training Center,software,a.golubovich,,,Major,,,s.bristy,s.bristy,29/May/26 8:03 PM,04/Jun/26 10:25 PM,04/Jun/26 10:27 PM,,1.0,2.0,Burgershop,,0,,"*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open any page (Home / Contacts / About Us/ Menu Planner)
+ # Navigate to Sauces category from menu navigation
+ # Click cart icon
+
+*Actual result:* Cart panel is not accessible across website pages. Please see [^bug 1_Burger Shop.mp4]
+
+*Expected result:* Cart panel should be accessible from any part of the page.
+
+ ","OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)",,,0,0,,0%,0,0,,Leads and Reporter only,"29/May/26 8:02 PM;s.bristy;bug 1_Burger Shop.mp4;https://jira.a1qa.com/secure/attachment/2791450/bug+1_Burger+Shop.mp4",,,,,,,,,,,,,,,,,,,,,,,,,,,,All,,,,,,,,,,,,,,,Functional,,,,,,,,,,,,,,,,,,,,,,,,"0|ifwmgg:",9223372036854775807,,,,,,,,,2-Major,,,,,,,,,,,,,,,,,,,,0.0,,,,,"29/May/26 11:23 PM;s.bristy;h2. Sauces Menu: Cart panel is not accessible across website pages
+h3. Details
+ * 
+{*}Affects Version/s:{*}1.0
+ * 
+{*}Component/s:{*}[Burgershop|https://jira.a1qa.com/issues/?jql=project+%3D+QATC+AND+component+%3D+Burgershop]
+ * 
+*Environment:*
+OS: Windows 11 Pro
+
+Browser: Google Chrome (148.0.7778.217)
+
+ * 
+*Severity/Importance:*
+2-Major
+ * 
+*Error Type:*
+Functional
+h3. Description
+*Steps:*
+ # Go to [https://burgershop-stage.qa-academy.eu|https://burgershop-stage.qa-academy.eu/]
+ # Open any page (Home / Contacts / About Us/ Menu Planner)
+ # Navigate to Sauces category from menu navigation
+ # Click cart icon
+
+*Actual result:* Cart panel is not accessible across website pages. Please see [^bug 1_Burger Shop.mp4]
+
+*Expected result:* Cart panel should be accessible from any part of the page.
+
+*Note:* Issue is reproducible on The About Us page.;;;",
